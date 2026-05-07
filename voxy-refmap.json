@@ -1,0 +1,98 @@
+{
+  "mappings": {
+    "me/cortex/voxy/client/mixin/minecraft/MixinClientChunkManager": {
+      "unload": "Lnet/minecraft/class_631;method_2859(Lnet/minecraft/class_1923;)V"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinClientCommonNetworkHandler": {
+      "onPacketException": "Lnet/minecraft/class_8673;method_59807(Lnet/minecraft/class_2596;Ljava/lang/Exception;)V"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinClientLoginNetworkHandler": {
+      "Lnet/minecraft/network/packet/s2c/play/GameJoinS2CPacket;commonPlayerSpawnInfo()Lnet/minecraft/network/packet/s2c/play/CommonPlayerSpawnInfo;": "Lnet/minecraft/class_2678;comp_1727()Lnet/minecraft/class_8589;",
+      "onGameJoin": "Lnet/minecraft/class_634;method_11120(Lnet/minecraft/class_2678;)V"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinDebugHud": {
+      "getRightText": "Lnet/minecraft/class_340;method_1839()Ljava/util/List;"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinFogRenderer": {
+      "Lnet/minecraft/client/render/fog/FogData;renderDistanceEnd:F": "Lnet/minecraft/class_7285;field_60585:F",
+      "applyFog(Lnet/minecraft/client/render/Camera;IZLnet/minecraft/client/render/RenderTickCounter;FLnet/minecraft/client/world/ClientWorld;)Lorg/joml/Vector4f;": "Lnet/minecraft/class_758;method_3211(Lnet/minecraft/class_4184;IZLnet/minecraft/class_9779;FLnet/minecraft/class_638;)Lorg/joml/Vector4f;"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinGlDebug": {
+      "onDebugMessage": "Lnet/minecraft/class_1008;method_4224(IIIIIJJ)V"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinMinecraftClient": {
+      "disconnect(Lnet/minecraft/client/gui/screen/Screen;Z)V": "Lnet/minecraft/class_310;method_18096(Lnet/minecraft/class_437;Z)V"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinThreadExecutor": {
+      "Lnet/minecraft/util/thread/ThreadExecutor;isMemoryError(Ljava/lang/Throwable;)Z": "Lnet/minecraft/class_1255;method_61391(Ljava/lang/Throwable;)Z",
+      "executeTask": "Lnet/minecraft/class_1255;method_18859(Ljava/lang/Runnable;)V"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinWindow": {
+      "<init>": "Lnet/minecraft/class_1041;<init>(Lnet/minecraft/class_3678;Lnet/minecraft/class_323;Lnet/minecraft/class_543;Ljava/lang/String;Ljava/lang/String;)V",
+      "Lnet/minecraft/client/util/Window;throwOnGlError()V": "Lnet/minecraft/class_1041;method_4481()V"
+    },
+    "me/cortex/voxy/client/mixin/minecraft/MixinWorldRenderer": {
+      "close": "Lnet/minecraft/class_761;close()V",
+      "reload()V": "Lnet/minecraft/class_761;method_3279()V",
+      "setWorld": "Lnet/minecraft/class_761;method_3244(Lnet/minecraft/class_638;)V"
+    },
+    "me/cortex/voxy/client/mixin/sodium/MixinSodiumOptionsGUI": {
+      "<init>": "Lnet/caffeinemc/mods/sodium/client/gui/SodiumOptionsGUI;<init>(Lnet/minecraft/class_437;)V"
+    },
+    "me/cortex/voxy/commonImpl/mixin/chunky/MixinFabricWorld": {
+      "Lorg/popcraft/chunky/mixin/ServerChunkCacheMixin;invokeGetChunkFutureMainThread(IILnet/minecraft/world/chunk/ChunkStatus;Z)Ljava/util/concurrent/CompletableFuture;": "Lorg/popcraft/chunky/mixin/ServerChunkCacheMixin;invokeGetChunkFutureMainThread(IILnet/minecraft/class_2806;Z)Ljava/util/concurrent/CompletableFuture;"
+    },
+    "me/cortex/voxy/commonImpl/mixin/minecraft/MixinWorld": {
+      "<init>": "Lnet/minecraft/class_1937;<init>(Lnet/minecraft/class_5269;Lnet/minecraft/class_5321;Lnet/minecraft/class_5455;Lnet/minecraft/class_6880;ZZJI)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "me/cortex/voxy/client/mixin/minecraft/MixinClientChunkManager": {
+        "unload": "Lnet/minecraft/class_631;method_2859(Lnet/minecraft/class_1923;)V"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinClientCommonNetworkHandler": {
+        "onPacketException": "Lnet/minecraft/class_8673;method_59807(Lnet/minecraft/class_2596;Ljava/lang/Exception;)V"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinClientLoginNetworkHandler": {
+        "Lnet/minecraft/network/packet/s2c/play/GameJoinS2CPacket;commonPlayerSpawnInfo()Lnet/minecraft/network/packet/s2c/play/CommonPlayerSpawnInfo;": "Lnet/minecraft/class_2678;comp_1727()Lnet/minecraft/class_8589;",
+        "onGameJoin": "Lnet/minecraft/class_634;method_11120(Lnet/minecraft/class_2678;)V"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinDebugHud": {
+        "getRightText": "Lnet/minecraft/class_340;method_1839()Ljava/util/List;"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinFogRenderer": {
+        "Lnet/minecraft/client/render/fog/FogData;renderDistanceEnd:F": "Lnet/minecraft/class_7285;field_60585:F",
+        "applyFog(Lnet/minecraft/client/render/Camera;IZLnet/minecraft/client/render/RenderTickCounter;FLnet/minecraft/client/world/ClientWorld;)Lorg/joml/Vector4f;": "Lnet/minecraft/class_758;method_3211(Lnet/minecraft/class_4184;IZLnet/minecraft/class_9779;FLnet/minecraft/class_638;)Lorg/joml/Vector4f;"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinGlDebug": {
+        "onDebugMessage": "Lnet/minecraft/class_1008;method_4224(IIIIIJJ)V"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinMinecraftClient": {
+        "disconnect(Lnet/minecraft/client/gui/screen/Screen;Z)V": "Lnet/minecraft/class_310;method_18096(Lnet/minecraft/class_437;Z)V"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinThreadExecutor": {
+        "Lnet/minecraft/util/thread/ThreadExecutor;isMemoryError(Ljava/lang/Throwable;)Z": "Lnet/minecraft/class_1255;method_61391(Ljava/lang/Throwable;)Z",
+        "executeTask": "Lnet/minecraft/class_1255;method_18859(Ljava/lang/Runnable;)V"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinWindow": {
+        "<init>": "Lnet/minecraft/class_1041;<init>(Lnet/minecraft/class_3678;Lnet/minecraft/class_323;Lnet/minecraft/class_543;Ljava/lang/String;Ljava/lang/String;)V",
+        "Lnet/minecraft/client/util/Window;throwOnGlError()V": "Lnet/minecraft/class_1041;method_4481()V"
+      },
+      "me/cortex/voxy/client/mixin/minecraft/MixinWorldRenderer": {
+        "close": "Lnet/minecraft/class_761;close()V",
+        "reload()V": "Lnet/minecraft/class_761;method_3279()V",
+        "setWorld": "Lnet/minecraft/class_761;method_3244(Lnet/minecraft/class_638;)V"
+      },
+      "me/cortex/voxy/client/mixin/sodium/MixinSodiumOptionsGUI": {
+        "<init>": "Lnet/caffeinemc/mods/sodium/client/gui/SodiumOptionsGUI;<init>(Lnet/minecraft/class_437;)V"
+      },
+      "me/cortex/voxy/commonImpl/mixin/chunky/MixinFabricWorld": {
+        "Lorg/popcraft/chunky/mixin/ServerChunkCacheMixin;invokeGetChunkFutureMainThread(IILnet/minecraft/world/chunk/ChunkStatus;Z)Ljava/util/concurrent/CompletableFuture;": "Lorg/popcraft/chunky/mixin/ServerChunkCacheMixin;invokeGetChunkFutureMainThread(IILnet/minecraft/class_2806;Z)Ljava/util/concurrent/CompletableFuture;"
+      },
+      "me/cortex/voxy/commonImpl/mixin/minecraft/MixinWorld": {
+        "<init>": "Lnet/minecraft/class_1937;<init>(Lnet/minecraft/class_5269;Lnet/minecraft/class_5321;Lnet/minecraft/class_5455;Lnet/minecraft/class_6880;ZZJI)V"
+      }
+    }
+  }
+}
